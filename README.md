@@ -1,3 +1,5 @@
+> Imported copy of [git-ecosystem/git-credential-manager](https://github.com/git-ecosystem/git-credential-manager) by git-ecosystem, kept for reference.
+
 # Git Credential Manager
 
 [![Build Status][build-status-badge]][workflow-status]
